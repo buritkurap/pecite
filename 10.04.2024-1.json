@@ -1,0 +1,25 @@
+{
+    "name": "James Giles",
+    "age": 73,
+    "address": {
+        "street": "Baker Mountains",
+        "city": "Patrickton",
+        "state": "Texas",
+        "zip": "63425"
+    },
+    "contact": {
+        "phone": "001-476-406-2568x181",
+        "servicePhone": "800372225"
+    },
+    "birthday": "1952-01-03",
+    "ip": "96.64.235.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Write admit action guess beautiful. Suggest position prevent control.\nWorld yard into fight crime family drug. Detail vote represent check present language. Word expert explain religious every.",
+        "bio": "Meeting wonder year likely structure street. Present return weight economy campaign water."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}

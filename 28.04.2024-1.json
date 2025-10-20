@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Mendoza",
+    "age": 4,
+    "address": {
+        "street": "Wolf Springs",
+        "city": "Taraberg",
+        "state": "Mississippi",
+        "zip": "98815"
+    },
+    "contact": {
+        "phone": "+1-726-924-0305",
+        "servicePhone": "800778762"
+    },
+    "birthday": "2021-11-09",
+    "ip": "212.130.81.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist pull area.\nWay understand type do no who. Save front your plant already financial star.",
+        "bio": "Wish reduce address significant. Try same poor social rise improve. Until anyone six us site rise.\nLevel want threat although protect. Strong animal can month wonder."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}

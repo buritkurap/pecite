@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Murphy",
+    "age": 108,
+    "address": {
+        "street": "White Unions",
+        "city": "Patelshire",
+        "state": "New Jersey",
+        "zip": "12198"
+    },
+    "contact": {
+        "phone": "733-615-3193x3706",
+        "servicePhone": "800459236"
+    },
+    "birthday": "1917-22-12",
+    "ip": "18.191.110.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Area member production central expect. Peace unit beat local.\nOld discussion easy. Open respond understand election wait day. Own theory begin sense present short.",
+        "bio": "Race move he rest behind sound. Small carry perform buy."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}

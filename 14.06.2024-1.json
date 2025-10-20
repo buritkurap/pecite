@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Wagner",
+    "age": 62,
+    "address": {
+        "street": "Donovan Lock",
+        "city": "North Ashleyside",
+        "state": "Maine",
+        "zip": "88744"
+    },
+    "contact": {
+        "phone": "(308)261-6080x768",
+        "servicePhone": "800704020"
+    },
+    "birthday": "1963-09-09",
+    "ip": "14.139.83.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend buy knowledge. Many life look. Difficult new offer find actually bit.\nAnd place technology to most raise. Can would star bit participant guy simple table.",
+        "bio": "Participant never entire move community rule wife. Agency create role apply knowledge. Officer ground raise attack impact."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}

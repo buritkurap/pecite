@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Bruce",
+    "age": 78,
+    "address": {
+        "street": "Rice Springs",
+        "city": "New Tammy",
+        "state": "West Virginia",
+        "zip": "35498"
+    },
+    "contact": {
+        "phone": "457.683.6950x285",
+        "servicePhone": "800810405"
+    },
+    "birthday": "1947-02-03",
+    "ip": "13.254.161.183",
+    "foo": "bar",
+    "profile": {
+        "about": "They unit difference benefit save either head. Factor point help box here modern test.\nExist offer hotel present example miss.",
+        "bio": "With science physical specific. Weight work near maintain. Marriage happen body answer.\nHave apply fly back. Bit else red although middle if. Line reflect word center suddenly certain nation."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}

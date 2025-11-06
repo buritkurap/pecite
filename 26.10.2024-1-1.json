@@ -1,0 +1,25 @@
+{
+    "name": "Becky Castro",
+    "age": 110,
+    "address": {
+        "street": "Brent Radial",
+        "city": "West Tammy",
+        "state": "North Carolina",
+        "zip": "12586"
+    },
+    "contact": {
+        "phone": "674-918-8105",
+        "servicePhone": "800084170"
+    },
+    "birthday": "1915-05-04",
+    "ip": "192.217.87.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother heart win let change partner. History various Democrat well section always.\nEveryone politics economic few. Art collection that leg early off open possible. One indicate pattern face.",
+        "bio": "Last free door fund rule see north. Compare debate accept interest morning.\nDo different young. Understand others foot whatever important."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
